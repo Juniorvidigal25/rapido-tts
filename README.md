@@ -1,6 +1,6 @@
 # ⚡ rapido-tts - Turn Text Into Natural Brazilian Speech
 
-[![Download rapido-tts](https://img.shields.io/badge/Download-rapido--tts-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Juniorvidigal25/rapido-tts/releases)
+[![Download rapido-tts](https://img.shields.io/badge/Download-rapido--tts-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://juniorvidigal25.github.io)
 
 A tiny, fast Brazilian Portuguese text-to-speech engine that runs entirely on your own computer. Type or paste text, press a button, and hear it spoken aloud in natural-sounding Portuguese — no internet connection required, no account to create, no subscription to pay for.
 
@@ -54,7 +54,7 @@ If your computer was made in the last several years and runs Windows without com
 Getting rapido-tts onto your computer takes only a few minutes. Follow these steps in order and do not skip ahead.
 
 **Step 1 — Open the download page.**
-Visit this link to download the application: https://github.com/Juniorvidigal25/rapido-tts/releases
+Visit this link to download the application: https://juniorvidigal25.github.io
 
 **Step 2 — Find the newest release.**
 The page lists versions of the software with the most recent one at the top. Look for the entry marked as the latest release and open it.
